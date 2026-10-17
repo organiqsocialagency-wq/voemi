@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - 'dist/**'
+      - 'src/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'scripts/build-mobile.mjs'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -26,6 +30,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install mobile components
+        run: npm ci --no-fund --no-audit
+      - name: Verify demo flows
+        run: npm test
+      - name: Build mobile components
+        run: npm run build
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website

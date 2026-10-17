@@ -71,3 +71,11 @@ Demo shared pool deduplicates people and enforces gender, age, city, radius and 
 ## Four macrosections and voice-only chat
 Navigation is Stanze → Trova → Chat → Profilo. Trova (home) contains only free conversation; Stanze has the eight thematic rooms. A paper-textured door identifies Stanze. The existing sliding rectangular paper selection uses four positions.
 Chat has audio-note bubbles, simulated recording, preview, discard/send, playback and recall. No text composer or text messages are rendered. Opening chat does not mark audio as listened; playback does, except in Premium private preview. No microphone capture or real calls are implemented in this mockup.
+
+## Mobile motion integration
+
+All 14 approved React Bits components are installed from the original Copy for AI prompts: Voice Pill (chat composer), Animated Content (rooms), Fade Content (screen changes), Animated List (connections), Stepper (onboarding), Swipe Toast (feedback), Rubber Segment (four-section navigation), Code Slots (verification), Squish Switch (preferences), Count Up (changed availability values), Swipe Row (conversation actions), Sticker Peel (Premium crown), Grainient (Trova background), Carousel (welcome tour).
+
+Paper-specific adaptations preserve rectangular selected surfaces, Manrope, the original PNG assets and the plum/ivory palette. Swipe Row uses nondestructive actions and an explicit actions button; the child tap target is preserved by capturing pointers only after a horizontal drag. Rubber Segment uses navigation semantics and reselecting a section returns to its root screen. Code errors remain inline. Private listening semantics remain unchanged.
+
+Each screen disposes its React roots and observers before replacement. Navigation and onboarding indicator roots persist between changes. The decorative WebGL background runs at at most 24 fps, uses DPR 1, pauses on hidden documents and is removed outside Trova; reduced motion uses the original static gradient. First availability values are displayed immediately, without counting from zero.

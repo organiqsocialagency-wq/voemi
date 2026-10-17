@@ -43,7 +43,7 @@ paperLayer=function(el){
 };
 const previousDriveMaterials=applyMaterials;
 applyMaterials=function(){
- document.querySelectorAll('input,select').forEach(input=>{if(input.closest('.png-input-shell'))return;const wrap=document.createElement('span');wrap.className='png-input-shell';input.before(wrap);wrap.append(input)});
+ document.querySelectorAll('input,select').forEach(input=>{if(input.closest('.png-input-shell,.bits-island'))return;const wrap=document.createElement('span');wrap.className='png-input-shell';input.before(wrap);wrap.append(input)});
  previousDriveMaterials();
  document.querySelectorAll('.png-input-shell').forEach(el=>{materialObserver.observe(el);paperLayer(el)});
  document.querySelectorAll('.brand').forEach(el=>el.innerHTML=state.view==='onboarding'?drivePicture('Voemi_Logo_logo.png','full-paper-logo'):paperBrand());
