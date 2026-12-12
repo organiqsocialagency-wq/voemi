@@ -46,7 +46,7 @@ Persone, disponibilità, match e risposte sono simulati. Non sono presenti auten
 
 ## Identità visiva
 
-Manrope; viola `#8F5CF6`, viola soft `#B783EC`, corallo `#FF5D6C`, lavanda `#F8F4FF`, ink `#17141B`. Il font viene caricato da Google Fonts.
+Manrope; viola `#8F5CF6`, viola soft `#B783EC`, corallo `#FF5D6C`, lavanda `#F8F4FF`, ink `#17141B`. Il font viene servito da `dist/fonts/`; la licenza SIL OFL è inclusa.
 
 ## Evoluzione del pilota
 
